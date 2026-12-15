@@ -9,7 +9,7 @@ export const prerender = false;
 
 const { lang: rawLang } = Astro.params;
 const lang = rawLang === "en" ? "en" : "es";
-const htmlLang = lang === "en" ? "en" : "es-MX";
+const htmlLang = lang === "en" ? "en-US" : "es-MX";
 
 const strapiBase = getEnv(Astro.locals, "STRAPI_URL").replace(/\/$/, "");
 const articles = await getArticles({ locals: Astro.locals, lang });

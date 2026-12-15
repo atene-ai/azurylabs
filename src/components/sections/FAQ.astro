@@ -14,7 +14,7 @@ const items = t("faq.items") as { q: string; a: string }[];
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  inLanguage: lang === "en" ? "en" : "es-MX",
+  inLanguage: lang === "en" ? "en-US" : "es-MX",
   mainEntity: items.map((item) => ({
     "@type": "Question",
     name: item.q,

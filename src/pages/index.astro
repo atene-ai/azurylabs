@@ -1,7 +1,10 @@
 ---
-import type { APIContext } from "astro";
 export const prerender = false;
-export async function GET({ redirect }: APIContext) {
-  return redirect("/en/", 302);
-}
+
+const saved = Astro.cookies.get("azury-lang")?.value;
+const target = saved === "es" || saved === "en" ? `/${saved}/` : "/en/";
+const response = Astro.redirect(target, 302);
+response.headers.set("Cache-Control", "private, no-store");
+response.headers.set("Vary", "Cookie");
+return response;
 ---

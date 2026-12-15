@@ -11,7 +11,7 @@ export function getStaticPaths() {
 }
 
 const { lang } = Astro.params;
-const htmlLang = lang === "en" ? "en" : "es-MX";
+const htmlLang = lang === "en" ? "en-US" : "es-MX";
 const t = useTranslations(lang);
 const lastUpdated =
   lang === "es" ? "6 de octubre de 2026" : "October 6, 2026";

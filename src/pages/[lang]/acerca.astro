@@ -12,7 +12,7 @@ export const prerender = false;
 
 const { lang: rawLang } = Astro.params;
 const lang = rawLang === "en" ? "en" : "es";
-const htmlLang = lang === "en" ? "en" : "es-MX";
+const htmlLang = lang === "en" ? "en-US" : "es-MX";
 const t = useTranslations(lang);
 const contactCopy = lang === "es"
   ? {
@@ -96,7 +96,7 @@ Astro.response.headers.set(
               {teamMembers.length ? (lang === "es" ? "Conoce al equipo" : "Meet the team") : (lang === "es" ? "Nuestra visión" : "Our vision")}<span aria-hidden="true">↓</span>
             </a>
           </div>
-          <p class="about-hero__markets">Idaho LLC <span aria-hidden="true">·</span> United States <span aria-hidden="true">·</span> {lang === "es" ? "Operación Global" : "Global Delivery"}</p>
+          <p class="about-hero__markets">Idaho LLC <span aria-hidden="true">·</span> {lang === "es" ? "Estados Unidos" : "United States"} <span aria-hidden="true">·</span> {lang === "es" ? "Operación Global" : "Global Delivery"}</p>
         </div>
         <aside class="about-hero__statement" aria-label={lang === "es" ? "Tesis Azury" : "Azury thesis"}>
           <div class="about-hero__statement-top">
