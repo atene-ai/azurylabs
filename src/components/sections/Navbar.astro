@@ -84,14 +84,14 @@ const enPath = lang === "en" ? currentPath : nextPath;
         src="/images/logos/azurylabs-logotipo-h-white.png"
         alt="Azury Labs"
         class="logo__mark"
-        width="180"
-        height="52"
+        width="169"
+        height="42"
         loading="eager"
       />
     </a>
 
     <!-- Nav links -->
-    <nav class="navbar__nav" aria-label="Navegación principal">
+    <nav class="navbar__nav" aria-label={lang === "es" ? "Navegación principal" : "Main navigation"}>
       {
         navLinks.map((link) => (
           <a href={link.href} class="navbar__link">
@@ -147,7 +147,7 @@ const enPath = lang === "en" ? currentPath : nextPath;
     <button
       class="navbar__burger"
       id="burger"
-      aria-label="Abrir menú"
+      aria-label={lang === "es" ? "Abrir menú" : "Open menu"}
       aria-expanded="false"
     >
       <span></span><span></span><span></span>

@@ -17,10 +17,12 @@ const { product, featured = false, compact = false, mirrored = false } = Astro.p
     client:load
     id={product.id}
     src={product.logo ?? undefined}
-    alt={product.logoAlt || `Iruz ${product.wordmark}`}
+    alt={product.logoAlt || `Azury ${product.wordmark}`}
     width={product.logoWidth}
     height={product.logoHeight}
     wordmark={product.wordmark ?? undefined}
+    brandPrefix="AZURY"
+    markSrc="/images/logos/azurylabs-isotipo-black.png"
     background={product.artwork.base}
     colors={product.artwork.colors}
     mirrored={mirrored}

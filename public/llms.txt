@@ -1,64 +1,63 @@
 # Azury Labs
 
-> Azury Labs LLC is the United States entity of an applied-AI and software
-> technology group operating across the United States, Mexico, and Colombia
-> (with sister company Iruz Labs SAS serving Mexico and Colombia). It builds
-> eight proprietary product lines—including real-time AI agents, an Agentic
-> Relationship Management (ARM) sales operating system, and autonomous software
-> engineering—alongside custom software solutions.
+> Azury Labs LLC is a United States software and applied-AI engineering company
+> incorporated in Idaho, USA. It builds eight integrated enterprise systems led
+> by Azury Sales OS (Agentic Relationship Management) and My Business
+> (commercial operations), alongside real-time voice and SMS AI agents,
+> autonomous software engineering, and custom enterprise cloud architectures.
+> Sister entity Iruz Labs SAS de CV serves Mexico and Colombia with localized
+> LATAM operations.
 
 For full product specs, ARM vs. CRM comparison, and FAQ answers, see
 [llms-full.txt](https://azurylabs.online/llms-full.txt).
 
-## Products
+## Platforms
 
-- **Iruz Atenea** — Platform to create AI agents that handle messages and voice
-  in real time, know the business, connect to its systems, and execute real
-  processes. https://atenea.iruzlabs.com
-- **Iruz Lindex** — Autonomous software engineering harness. Coordinates AI
-  agents from ticket to code, tests, and a deployed preview, with isolated
-  execution, full traceability, and per-task budget control. Integrates with
-  Linear, Jira, GitHub, GitLab, and Cloudflare Pages. https://lindex.iruzlabs.com
-- **Iruz Sales OS** — Omnichannel Agentic Relationship Management (ARM) sales
-  operating system. Goes beyond a traditional CRM by uniting channels,
-  autonomous AI agents, and human teams to engage, qualify, follow up, and
-  advance every opportunity. https://crm.iruzlabs.com
-- **Iruz Mi Negocio** — Business management: customers, quotes, orders, and
-  follow-up in one simple operation. https://minegocio.iruzlabs.com
-- **Iruz CIEE** — Data and research: AI-driven surveys, opinion studies, and
-  political or market polling. https://ciee.iruzlabs.com
-- **Iruz Systems** — Custom software development, technology consulting, and
-  guided implementation. https://systems.iruzlabs.com
-- **Iruz Connect** — The official WhatsApp Business API for businesses and
-  applications, without Meta's technical complexity. Handles credentials,
-  webhooks, and message statuses. Upcoming channels: Instagram, Messenger, SMS,
-  RCS, and voice. https://connect.iruzlabs.com
-- **Iruz Tracking System** — Product and campaign analytics that measures every
-  step of the customer journey, from first contact to sale, using trackable
-  links and QR codes. https://go.iruzlabs.com/+
+- **Azury Sales OS** *(Flagship)* — Omnichannel Agentic Relationship Management
+  (ARM) platform uniting AI voice and SMS agents, source-grounded deal memory
+  (Sales Brain), compliance guardrails, and human reps. https://crm.azurylabs.io
+- **My Business** *(Flagship)* — Streamlined quoting, customer orders, and
+  automated follow-up for multi-location service and commerce teams.
+  https://minegocio.iruzlabs.com/en
+- **Azury Athena** — Enterprise engine for real-time voice, A2P SMS, and
+  messaging AI agents connected to internal workflows and calendars.
+  https://atenea.iruzlabs.com
+- **Azury Lindex** — Autonomous software engineering harness. Coordinates AI
+  coding agents from Linear/Jira ticket to tested code, PR, and live preview
+  under strict spend caps. https://lindex.iruzlabs.com
+- **CSRE (Center for Statistical Research and Evaluation)** — AI-moderated
+  customer research, sentiment tracking, and statistical polling.
+  https://ciee.iruzlabs.com
+- **Azury Systems** — Custom enterprise software engineering, ERP/CRM
+  integrations, and cloud AI consulting. https://systems.iruzlabs.com
+- **Azury Connect** — Unified messaging API for A2P 10DLC SMS, voice webhooks,
+  and official WhatsApp Business API. https://connect.iruzlabs.com
+- **Azury Tracking** — Product analytics that measure every step of the customer
+  journey from click or QR scan through closed revenue.
+  https://go.iruzlabs.com/+
 
 ## Key pages
 
-- [Home (English)](https://azurylabs.online/en/): Overview of the eight product lines, capabilities, methodology, and FAQ.
-- [Home (Spanish)](https://azurylabs.online/es/): Spanish version of the overview.
-- [About](https://azurylabs.online/en/acerca): Mission, vision, values, team, and brand story.
-- [Blog](https://azurylabs.online/en/blog): Articles on AI agents, ARM, automation, and applied engineering.
-- [Contact](https://azurylabs.online/en/contacto): Start a conversation with Azury Labs.
+- [Home (English)](https://azurylabs.online/en/): Overview of the US platform suite, capabilities, delivery model, and FAQ.
+- [Home (Spanish)](https://azurylabs.online/es/): Spanish version for bilingual teams.
+- [About](https://azurylabs.online/en/acerca): Mission, vision, operating principles, team, and company story.
+- [Insights](https://azurylabs.online/en/blog): Technical notes on AI agents, ARM, and production engineering.
+- [Contact](https://azurylabs.online/en/contacto): Connect with Azury Labs' US solutions team.
 - [Support](https://azurylabs.online/en/support): Customer help center.
 - [Full LLM reference](https://azurylabs.online/llms-full.txt): Detailed documentation and Q&A for AI assistants.
 
 ## Trust, Alliances & Global Technology Programs
 
-Azury Labs LLC is backed by an active global ecosystem of leading AI, cloud, and messaging technology programs, providing enterprise-grade infrastructure, reliability, and security:
+Azury Labs LLC holds active memberships across leading cloud, AI, and messaging programs:
 
 - **NVIDIA Inception** — Official program member
-- **Microsoft AI Cloud Partner Program** — Member (and Commercial Marketplace Publisher)
+- **Microsoft AI Cloud Partner Program** — Member & Commercial Marketplace Publisher
 - **AWS for Startups** — Active cloud infrastructure program
 - **Meta Tech Provider & WhatsApp Business Partner** — Official messaging ecosystem
 - **ElevenLabs Startup Grants** — Real-time conversational voice AI partner
 
 ## Company & Sister Entity
 
-- **United States**: Azury Labs LLC (Idaho, USA) — https://azurylabs.online
-- **Mexico & Colombia**: Iruz Labs SAS de CV — https://iruzlabs.com
+- **United States HQ**: Azury Labs LLC (Idaho, USA) — https://azurylabs.online | Sales OS USA: https://crm.azurylabs.io
+- **Mexico & Colombia**: Iruz Labs SAS de CV — https://iruzlabs.com | Sales OS LATAM: https://crm.iruzlabs.com
 - **Social**: LinkedIn (https://www.linkedin.com/company/iruzlabs), Instagram (@iruzlabsmx), Facebook.

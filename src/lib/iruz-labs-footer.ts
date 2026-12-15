@@ -141,6 +141,40 @@ export const footerProducts: ReadonlyArray<{ id: FooterProductId; label: string;
   { id: "tracking", label: "Iruz Tracking System", href: "https://go.iruzlabs.com/+" },
 ];
 
+/** Presentación de marca y URLs para Estados Unidos (Azury Labs LLC). */
+const azuryProductOverrides: Partial<Record<FooterProductId, { label: string; href?: string }>> = {
+  "sales-os": { label: "Azury Sales OS", href: "https://crm.azurylabs.io" },
+  "mi-negocio": { label: "My Business" },
+  atenea: { label: "Azury Athena" },
+  lindex: { label: "Azury Lindex" },
+  ciee: { label: "CSRE" },
+  systems: { label: "Azury Systems" },
+  connect: { label: "Azury Connect" },
+  tracking: { label: "Azury Tracking" },
+};
+
+const azuryProductOrder: FooterProductId[] = [
+  "sales-os",
+  "mi-negocio",
+  "atenea",
+  "lindex",
+  "ciee",
+  "systems",
+  "connect",
+  "tracking",
+];
+
+const azuryCopyOverrides: Record<FooterLang, { tagline: string; status: string }> = {
+  en: {
+    tagline: "Applied artificial intelligence, agentic platforms and custom enterprise engineering.",
+    status: "All systems operational · US & Global",
+  },
+  es: {
+    tagline: "Inteligencia artificial aplicada, plataformas agénticas e ingeniería de software.",
+    status: "Operación activa · EE. UU. y Global",
+  },
+};
+
 const socialIcon = (body: string) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 
@@ -234,23 +268,41 @@ export function footerLang(value: string | undefined): FooterLang {
 
 /** Arma el contenido del footer para un sitio e idioma. */
 export function buildFooter(lang: FooterLang, site: FooterSite = {}) {
-  const copy = footerCopy[lang];
-  const brand = footerBrands[site.brand ?? "iruzlabs"];
-  const companyOrigin = site.companyOrigin ?? CORPORATE_ORIGIN;
+  const brandId = site.brand ?? "iruzlabs";
+  const baseCopy = footerCopy[lang];
+  const copy =
+    brandId === "azurylabs"
+      ? { ...baseCopy, ...azuryCopyOverrides[lang] }
+      : baseCopy;
+  const brand = footerBrands[brandId];
+  const defaultCorporateOrigin =
+    brandId === "azurylabs" ? "https://azurylabs.online" : CORPORATE_ORIGIN;
+  const companyOrigin = site.companyOrigin ?? defaultCorporateOrigin;
   const company = (path: string) => `${companyOrigin}/${lang}${path}`;
   const legal = site.legal ?? {
-    privacy: `${CORPORATE_ORIGIN}/{lang}/privacidad`,
-    terms: `${CORPORATE_ORIGIN}/{lang}/terminos`,
+    privacy: `${defaultCorporateOrigin}/{lang}/privacidad`,
+    terms: `${defaultCorporateOrigin}/{lang}/terminos`,
   };
 
-  const products: FooterLink[] = footerProducts.map(({ id, label, href }) => ({
-    label,
-    href: withLang(href, lang),
-    current: id === site.product,
-    external: true,
-  }));
-  // El producto propio del sitio va primero.
-  products.sort((a, b) => Number(Boolean(b.current)) - Number(Boolean(a.current)));
+  const priorityRank = (id: FooterProductId): number => {
+    const idx = azuryProductOrder.indexOf(id);
+    return idx === -1 ? 999 : idx;
+  };
+  const products: FooterLink[] = [...footerProducts]
+    .sort((a, b) => {
+      const currentDiff = Number(b.id === site.product) - Number(a.id === site.product);
+      if (currentDiff !== 0) return currentDiff;
+      return priorityRank(a.id) - priorityRank(b.id);
+    })
+    .map(({ id, label, href }) => {
+      const override = brandId === "azurylabs" ? azuryProductOverrides[id] : undefined;
+      return {
+        label: override?.label ?? label,
+        href: withLang(override?.href ?? href, lang),
+        current: id === site.product,
+        external: true,
+      };
+    });
 
   const columns: FooterColumn[] = [
     { id: "products", heading: copy.products, items: products },

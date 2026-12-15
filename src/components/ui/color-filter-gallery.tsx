@@ -222,6 +222,8 @@ export interface ProductColorBloomProps {
   width: number;
   height: number;
   wordmark?: string;
+  brandPrefix?: string;
+  markSrc?: string;
   background: string;
   colors: string[];
   mirrored?: boolean;
@@ -232,6 +234,8 @@ const PRODUCT_CIRCLES = [
   [76, 103, 54], [10, 103, 66], [97, 0, 36], [2, 5, 32],
 ];
 function ProductArtwork({ decorative = false, ...props }: ProductColorBloomProps & { decorative?: boolean }) {
+  const brandPrefix = props.brandPrefix ?? "AZURY";
+  const markSrc = props.markSrc ?? "/images/logos/azurylabs-isotipo-black.png";
   return <div className={`product-artwork product-artwork--${props.id}`} style={{ background: props.background }}>
     <div className="product-artwork__circles" aria-hidden="true">
       {PRODUCT_CIRCLES.map(([x, y, size], index) => <span key={index} className="product-artwork__circle" style={{
@@ -240,8 +244,8 @@ function ProductArtwork({ decorative = false, ...props }: ProductColorBloomProps
     </div>
     {props.src ? <img className="product-artwork__logo" src={props.src} alt={decorative ? "" : props.alt} width={props.width} height={props.height} loading="lazy" decoding="async" draggable={false} /> :
       <div className="product-artwork__wordmark" aria-label={decorative ? undefined : props.alt}>
-        <img src="/images/logos/iruzlabs-isotipo-black.png" alt="" width={512} height={512} loading="lazy" />
-        <span><small>IRUZ</small><strong>{props.wordmark}</strong></span>
+        <img src={markSrc} alt="" width={512} height={512} loading="lazy" />
+        <span><small>{brandPrefix}</small><strong>{props.wordmark}</strong></span>
       </div>}
   </div>;
 }

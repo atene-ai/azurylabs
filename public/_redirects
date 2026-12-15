@@ -1,5 +1,5 @@
 # Redirect root to default locale
-/     /es/   302
+/     /en/   302
 
 # Normalize locale paths (no trailing slash → with trailing slash)
 /es   /es/   301

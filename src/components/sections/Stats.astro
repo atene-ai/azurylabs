@@ -5,7 +5,7 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 const stats = [
   { key: "conversations", value: lang === "en" ? "AI" : "IA" },
-  { key: "responseTime", value: "8" }, { key: "industries", value: "3" }, { key: "uptime", value: "1:1" },
+  { key: "responseTime", value: "8" }, { key: "industries", value: "US" }, { key: "uptime", value: "1:1" },
 ].map((stat) => ({ ...stat, label: t(`stats.${stat.key}.label`), desc: t(`stats.${stat.key}.desc`) }));
 ---
 <section class="stats" id="empresa" aria-label={lang === "es" ? "Azury Labs en perspectiva" : "Azury Labs at a glance"}>
