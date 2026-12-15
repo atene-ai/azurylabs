@@ -5,80 +5,61 @@
 - **Brand**: Azury Labs
 - **Legal Entity**: Azury Labs LLC (Idaho, United States)
 - **Website**: https://azurylabs.online (default language: English `/en/`, also available in Spanish `/es/`)
-- **Sister Entity**: Iruz Labs SAS de CV (https://iruzlabs.com), serving Mexico and Colombia with local operations and regional pricing.
-- **Shared Ecosystem**: Both Azury Labs LLC (US) and Iruz Labs SAS (Mexico & Colombia) belong to the same applied-AI technology group and deliver the same eight-product ecosystem, tailored with regional commercial operations and pricing.
+- **Sales OS USA**: https://crm.azurylabs.io
+- **Sister Entity**: Iruz Labs SAS de CV (https://iruzlabs.com), serving Mexico and Colombia with localized LATAM operations.
 - **Programs & Memberships**: Member of NVIDIA Inception; Microsoft AI Cloud Partner Program & Commercial Marketplace Publisher; AWS for Startups; Meta Tech Provider; WhatsApp Business Partner; ElevenLabs Startup Grants.
 
 ## Core Positioning
 
-Azury Labs builds proprietary applied-AI platforms and custom software so companies can sell more, operate with clarity, and make data-driven decisions. The engagement model follows three stages:
-1. **Understand the challenge** (People · Process · Data)
-2. **Design the solution** (Product · AI · Integration)
-3. **Implement and improve** (Adoption · Measurement · Evolution)
+Azury Labs builds applied-AI platforms and custom enterprise engineering so US and global teams convert pipeline faster, operate with source-grounded context, and enforce hard compliance guardrails:
+1. **Audit the workflow** (Pipeline · Systems · SLAs)
+2. **Architect the stack** (Platforms · AI · APIs)
+3. **Deploy & optimize** (Rollout · Telemetry · Scale)
 
 ## What Is an ARM (Agentic Relationship Management)?
 
-**Iruz Sales OS** is an **ARM (Agentic Relationship Management)** platform—not a traditional CRM.
-- **Traditional CRM**: Passively stores contact records and relies on manual data entry and manual follow-ups by sales reps.
-- **ARM (Iruz Sales OS)**: Connects messaging channels, autonomous AI agents, and human sales teams in one omnichannel operating system that actively engages leads, qualifies prospects, schedules meetings, updates context, and advances opportunities in real time.
+**Azury Sales OS** is an **ARM (Agentic Relationship Management)** platform—not a passive CRM.
+- **Legacy CRM**: Stores static records and depends on manual data entry and manual follow-ups by reps.
+- **ARM (Azury Sales OS)**: Connects AI voice calls, A2P 10DLC SMS, web chat, Instagram, and WhatsApp Business API with living lead memory (Sales Brain), five mandatory compliance guardrails, and instant human rep override.
 
-## Product Ecosystem (8 Lines)
+## Product Suite (8 Platforms)
 
-1. **Iruz Atenea** — Real-Time Messaging & Voice AI Agent Platform
-   - URL: https://atenea.iruzlabs.com
-   - Capabilities: Builds specialized AI agents with proprietary business knowledge, custom workflows, and system integrations for real-time text and voice.
-   - Supported channels: WhatsApp Business, Telegram, Instagram Messenger, phone calls (voice), and Google Calendar.
-2. **Iruz Lindex** — Autonomous Software Engineering Harness
-   - URL: https://lindex.iruzlabs.com
-   - Capabilities: Coordinates AI coding agents from ticket to code, automated tests, PR, and deployed preview with isolated execution, full auditability, and per-task budget caps.
-   - Integrations: Linear, Jira, GitHub, GitLab, and Cloudflare Pages.
-3. **Iruz Sales OS** — Omnichannel ARM (Agentic Relationship Management)
-   - URL: https://crm.iruzlabs.com
-   - Capabilities: Unifies omnichannel conversations, autonomous AI agents, and human sales reps to qualify, follow up, and close opportunities without losing context.
-4. **Iruz Mi Negocio** — AI-Powered Business Management
+1. **Azury Sales OS** *(Flagship)* — Omnichannel ARM (Agentic Relationship Management)
+   - URL: https://crm.azurylabs.io
+   - Capabilities: Unifies voice, SMS, messaging channels, Sales Brain memory, and human closers in one revenue operating system.
+2. **My Business** *(Flagship)* — Commercial Operations, Quoting & Fulfillment
    - URL: https://minegocio.iruzlabs.com/en
-   - Capabilities: Centralizes customers, quotes, orders, and follow-up for growing SMBs without operational complexity.
-5. **Iruz CIEE** — Data, AI Surveys & Market Research
+   - Capabilities: Centralizes customers, quotes, order workflows, and automated follow-up for multi-location service and retail teams.
+3. **Azury Athena** — Real-Time Voice, SMS & Messaging AI Agent Engine
+   - URL: https://atenea.iruzlabs.com
+   - Capabilities: Deploys specialized AI agents grounded in verified business knowledge with deterministic guardrails and calendar/CRM execution.
+   - Channels: AI Voice, A2P 10DLC SMS, Web chat, Instagram, WhatsApp Business API, Google Calendar.
+4. **Azury Lindex** — Autonomous Software Engineering Harness
+   - URL: https://lindex.iruzlabs.com
+   - Capabilities: Coordinates AI coding agents from Linear/Jira ticket to tested code, pull request, and deployed preview under strict per-task spend caps.
+   - Integrations: Linear, Jira, GitHub, GitLab, Cloudflare Pages.
+5. **CSRE (Center for Statistical Research and Evaluation)** — AI-Moderated Market Research & Polling
    - URL: https://ciee.iruzlabs.com
-   - Capabilities: AI-assisted surveys, opinion studies, and political or market polling with actionable analytics.
-6. **Iruz Systems** — Custom Software Development & Technology Consulting
+   - Capabilities: Conversational AI surveys, opinion studies, and statistical polling.
+6. **Azury Systems** — Custom Enterprise Software & Applied AI Architecture
    - URL: https://systems.iruzlabs.com
-   - Capabilities: Bespoke software engineering, architecture consulting, and accompanied implementation when off-the-shelf tools are not enough.
-7. **Iruz Connect** — Official WhatsApp Business API Infrastructure
+   - Capabilities: Bespoke cloud microservices, legacy ERP/billing integrations, and production AI workflows.
+7. **Azury Connect** — Enterprise Messaging Infrastructure
    - URL: https://connect.iruzlabs.com
-   - Capabilities: Official WhatsApp Business API for companies and SaaS platforms without Meta's integration overhead—handling credentials, webhooks, and message delivery states. Roadmap: Instagram, Messenger, SMS, RCS, and voice.
-8. **Iruz Tracking System** — End-to-End Product & Campaign Analytics
+   - Capabilities: Unified messaging API for A2P 10DLC SMS, voice webhooks, and official WhatsApp Business API without carrier integration headaches.
+8. **Azury Tracking** — Product Analytics & Revenue Attribution
    - URL: https://go.iruzlabs.com/+
-   - Capabilities: Measures every step from initial scan or click (trackable links and QR codes) through lead, appointment, and closed sale to identify winning campaigns and funnel drop-offs.
-
-## Frequently Asked Questions (Canonical Answers)
-
-### What is Azury Labs?
-Azury Labs is a software company specialized in applied artificial intelligence. It builds proprietary products and custom solutions so companies can sell, operate, and decide with data across the United States, Mexico, and Colombia.
-
-### How are Azury Labs LLC and Iruz Labs SAS related?
-They are sister entities of the same technology group sharing the same eight-product ecosystem. Azury Labs LLC serves the United States market, while Iruz Labs SAS serves Mexico and Colombia with regional operations and pricing.
-
-### What technology partnerships and programs back Azury Labs?
-The group participates in multiple leading global AI, cloud, and messaging ecosystems—including NVIDIA Inception, the Microsoft AI Cloud Partner Program (with Commercial Marketplace Publisher status), AWS for Startups, Meta Tech Provider, WhatsApp Business Partner, and ElevenLabs Startup Grants—giving enterprise clients proven infrastructure, compliance, and scalability.
-
-### What is an ARM and how is Sales OS different from a traditional CRM?
-An ARM (Agentic Relationship Management) goes beyond passively logging contacts like a traditional CRM: in Sales OS, autonomous AI agents and human teams operate together across channels to engage, qualify, follow up, and advance every opportunity in real time.
-
-### Which channels does Iruz Atenea support?
-WhatsApp Business, Telegram, Instagram Messenger, real-time phone calls (voice), and Google Calendar, plus custom API integrations.
-
-### How does Iruz Lindex work?
-Lindex takes a development ticket (from Linear or Jira), runs AI agents inside an isolated environment with strict budget limits, writes and tests code, opens a pull request on GitHub or GitLab, and deploys a live preview (e.g., on Cloudflare Pages).
+   - Capabilities: Product analytics that measure every step of the customer journey from click or QR scan through qualified lead, appointment, and closed revenue.
 
 ## Canonical URLs
 
 - Home (EN): https://azurylabs.online/en/
 - Home (ES): https://azurylabs.online/es/
+- Sales OS (USA): https://crm.azurylabs.io/en/
 - About: https://azurylabs.online/en/acerca
 - Contact: https://azurylabs.online/en/contacto
 - Support: https://azurylabs.online/en/support
-- Blog: https://azurylabs.online/en/blog
+- Insights / Blog: https://azurylabs.online/en/blog
 - Privacy Policy: https://azurylabs.online/en/privacidad
 - Terms of Service: https://azurylabs.online/en/terminos
 - Sitemap: https://azurylabs.online/sitemap.xml

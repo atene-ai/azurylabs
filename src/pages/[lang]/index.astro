@@ -25,18 +25,18 @@ const htmlLang = lang === "en" ? "en" : "es-MX";
 const t = useTranslations(lang ?? "en");
 
 const titleMap = {
-  es: "Azury Labs — IA Aplicada, ARM (Sales OS) y Software a Medida",
-  en: "Azury Labs — Applied AI, ARM (Sales OS) & Custom Software",
+  es: "Azury Labs — IA Aplicada, Sales OS (ARM) y Software Empresarial",
+  en: "Azury Labs — Applied AI, Agentic Sales OS & Custom Software",
 };
 
 const descMap = {
-  es: "Azury Labs LLC crea agentes de IA (Atenea), ARM omnicanal (Sales OS), ingeniería autónoma (Lindex), API de WhatsApp y software a medida para tu operación.",
-  en: "Azury Labs LLC builds AI agents (Atenea), omnichannel ARM (Sales OS), autonomous engineering (Lindex), WhatsApp API and custom software for US businesses.",
+  es: "Azury Labs LLC (Idaho, EE. UU.) desarrolla agentes de IA para voz y mensajería, Sales OS agéntico (ARM), ingeniería autónoma e infraestructura de comunicaciones.",
+  en: "Azury Labs LLC is a US applied-AI engineering company building real-time voice and messaging AI agents, Agentic Sales OS (ARM), autonomous engineering, and custom software.",
 };
 
 const fullDescMap = {
-  es: "Azury Labs LLC crea productos propios y soluciones de IA aplicada: Atenea (agentes de IA de mensajes y voz), Lindex (ingeniería autónoma), Sales OS (ARM — Agentic Relationship Management), Mi Negocio, CIEE, Systems, Connect y Tracking System.",
-  en: "Azury Labs LLC builds applied AI products and custom software: Atenea (real-time messaging and voice AI agents), Lindex (autonomous software engineering), Sales OS (ARM — Agentic Relationship Management), Mi Negocio, CIEE, Systems, Connect and Tracking System.",
+  es: "Azury Labs LLC desarrolla plataformas de IA aplicada e ingeniería empresarial desde EE. UU.: Azury Sales OS (ARM), My Business, Azury Athena, Azury Lindex, CSRE (Center for Statistical Research and Evaluation), Azury Systems, Azury Connect y Azury Tracking.",
+  en: "Azury Labs LLC builds applied AI platforms and custom enterprise software from the United States: Azury Sales OS (ARM), My Business, Azury Athena (voice and messaging agents), Azury Lindex (autonomous software engineering), CSRE (Center for Statistical Research and Evaluation), Azury Systems, Azury Connect, and Azury Tracking.",
 };
 
 const site = Astro.site ?? Astro.url;
@@ -45,67 +45,67 @@ const orgId = `${site}#organization`;
 
 const products = [
   {
-    name: "Iruz Atenea",
+    name: "Azury Sales OS",
+    url: "https://crm.azurylabs.io",
+    category: "Agentic Relationship Management (ARM)",
+    features: t("products.salesOs.features"),
+    description: lang === "en"
+      ? "Omnichannel Agentic Relationship Management (ARM) revenue operating system uniting voice, SMS, messaging channels, AI agents, and human reps."
+      : "Sistema operativo comercial ARM (Agentic Relationship Management) que une voz, SMS, mensajería, agentes de IA y equipo humano.",
+  },
+  {
+    name: "My Business",
+    url: `https://minegocio.iruzlabs.com/${lang}`,
+    category: "Commercial operations software",
+    features: t("products.miNegocio.features"),
+    description: lang === "en"
+      ? "Streamlined customer, quoting, order management, and automated follow-up built for high-velocity teams."
+      : "Gestión ágil de clientes, cotizaciones, órdenes y seguimiento automatizado para equipos comerciales.",
+  },
+  {
+    name: "Azury Athena",
     url: "https://atenea.iruzlabs.com",
     category: "AI agent platform",
     features: t("products.atenea.features"),
     description: lang === "en"
-      ? "Platform to create AI agents that handle messages and voice in real time, connect to business systems and execute real processes."
-      : "Plataforma para crear agentes de IA que atienden mensajes y voz en tiempo real, se conectan a los sistemas del negocio y ejecutan procesos reales.",
+      ? "Enterprise AI agent engine for real-time voice, SMS, and messaging connected directly to internal workflows and systems."
+      : "Motor de agentes de IA para voz, SMS y mensajería en tiempo real conectado a los sistemas y flujos de tu negocio.",
   },
   {
-    name: "Iruz Lindex",
+    name: "Azury Lindex",
     url: "https://lindex.iruzlabs.com",
     category: "Autonomous software engineering harness",
     features: t("products.lindex.features"),
     description: lang === "en"
-      ? "Harness that coordinates AI agents from ticket to code, tests and a deployed preview, with isolated execution, full traceability and per-task budget control."
-      : "Harness que coordina agentes de IA del ticket al código, las pruebas y un preview desplegado, con ejecución aislada, trazabilidad y control de presupuesto por tarea.",
+      ? "Autonomous engineering harness coordinating AI agents from ticket to tested code, pull request, and preview deployment with strict budget controls."
+      : "Harness de ingeniería autónoma que coordina agentes de IA del ticket al código, pruebas y preview desplegado con control estricto de presupuesto.",
   },
   {
-    name: "Iruz Sales OS",
-    url: "https://crm.iruzlabs.com",
-    category: "Agentic Relationship Management (ARM)",
-    features: t("products.salesOs.features"),
-    description: lang === "en"
-      ? "Omnichannel Agentic Relationship Management (ARM) sales operating system that unites channels, AI agents and human teams to engage, qualify and advance every opportunity autonomously."
-      : "Sistema operativo de ventas ARM (Agentic Relationship Management) omnicanal que conecta canales, agentes de IA y equipo humano para atender, calificar y hacer avanzar cada oportunidad de forma autónoma.",
-  },
-  {
-    name: "Iruz Mi Negocio",
-    url: `https://minegocio.iruzlabs.com/${lang}`,
-    category: "Business management software",
-    features: t("products.miNegocio.features"),
-    description: lang === "en"
-      ? "Customers, quotes, orders and follow-up in one simple operation for growing businesses."
-      : "Clientes, cotizaciones, órdenes y seguimiento en una operación simple para negocios en crecimiento.",
-  },
-  {
-    name: "Iruz CIEE",
+    name: "CSRE",
     url: "https://ciee.iruzlabs.com",
-    category: "Surveys and market research",
+    category: "Center for Statistical Research and Evaluation",
     features: t("products.ciee.features"),
     description: lang === "en"
-      ? "AI-driven surveys, opinion studies and political or market polling."
-      : "Encuestas con IA, estudios de opinión y sondeos políticos o de mercado.",
+      ? "Center for Statistical Research and Evaluation: AI-powered audience surveys, opinion tracking, and market research intelligence."
+      : "Center for Statistical Research and Evaluation: encuestas con IA, estudios de opinión e investigación estadística accionable.",
   },
   {
-    name: "Iruz Connect",
+    name: "Azury Connect",
     url: new URL(connectHref(lang), Astro.url).toString(),
-    category: "WhatsApp Business API platform",
+    category: "Enterprise Messaging API",
     features: t("products.connect.features"),
     description: lang === "en"
-      ? "The official WhatsApp API for businesses and applications, without the technical complexity of Meta."
-      : "La API oficial de WhatsApp para empresas y aplicaciones, sin la complejidad técnica de Meta.",
+      ? "Unified messaging infrastructure for WhatsApp Business API, A2P SMS, voice webhooks, and multi-channel delivery."
+      : "Infraestructura de mensajería unificada para API oficial de WhatsApp, SMS, voz y webhooks empresariales.",
   },
   {
-    name: "Iruz Tracking System",
+    name: "Azury Tracking",
     url: new URL(trackingHref(lang), Astro.url).toString(),
-    category: "Product and campaign analytics",
+    category: "Product analytics and attribution",
     features: t("products.tracking.features"),
     description: lang === "en"
-      ? "Product analytics that measures every step of the customer journey, from first contact to sale."
-      : "Analítica de producto que mide cada paso del cliente, del primer contacto a la venta.",
+      ? "Product analytics that measure every step of the customer journey from click or QR scan to booked pipeline and closed revenue."
+      : "Analítica de producto que mide cada paso del recorrido del cliente desde el primer clic hasta el cierre.",
   },
 ];
 
@@ -152,11 +152,11 @@ const homeJsonLd = {
           position: products.length + 1,
           item: {
             "@type": "Service",
-            name: "Iruz Systems",
+            name: "Azury Systems",
             url: "https://systems.iruzlabs.com",
             serviceType: lang === "en"
-              ? "Custom software development and technology consulting"
-              : "Desarrollo de software a medida y consultoría tecnológica",
+              ? "Custom software engineering and applied AI consulting"
+              : "Ingeniería de software a la medida y consultoría en IA aplicada",
             provider: { "@id": orgId },
           },
         },

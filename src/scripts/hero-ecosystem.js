@@ -32,44 +32,44 @@ async function initEcosystem(root) {
 
   const brandDefinitions = [
     {
-      name: "IRUZ LABS",
-      image: "/images/logos/iruzlabs-logotipo-h-white.png",
+      name: "AZURY LABS",
+      image: "/images/logos/azurylabs-logotipo-h-white.png",
     },
     {
-      name: "ATENEA",
-      image: "/images/logos/iruzlabs-atenea-logo.png",
-    },
-    {
-      name: "IRUZ LINDEX",
-      image: "/images/logos/lindex-logo.png",
-    },
-    {
-      name: "IRUZ SALES OS",
+      name: "AZURY SALES OS",
       wordmark: "SALES OS",
     },
     {
-      name: "IRUZ MI NEGOCIO",
-      image: "/images/logos/mi-negocio-logo.png",
+      name: "MY BUSINESS",
+      wordmark: "MY BUSINESS",
     },
     {
-      name: "IRUZ CIEE",
-      image: "/images/logos/iruzlabs-ciee-logo.png",
+      name: "AZURY ATHENA",
+      image: "/images/logos/azurylabs-athena-logo.png",
     },
     {
-      name: "IRUZ SYSTEMS",
+      name: "AZURY LINDEX",
+      wordmark: "LINDEX",
+    },
+    {
+      name: "CSRE",
+      wordmark: "CSRE",
+    },
+    {
+      name: "AZURY SYSTEMS",
       wordmark: "SYSTEMS",
     },
     {
-      name: "IRUZ CONNECT",
-      image: "/images/logos/connect-logo.png",
+      name: "AZURY CONNECT",
+      wordmark: "CONNECT",
     },
     {
-      name: "IRUZ TRACKING SYSTEM",
-      image: "/images/logos/tracking-system-logo.png",
+      name: "AZURY TRACKING",
+      wordmark: "TRACKING",
     },
   ];
 
-  const mark = await loadImage("/images/logos/iruzlabs-isotipo-light.png");
+  const mark = await loadImage("/images/logos/azurylabs-isotipo-light.png");
   const targets = await Promise.all(
     brandDefinitions.map(async (brand) => {
       const canvas = brand.image
@@ -319,7 +319,7 @@ function createWordmarkCanvas(mark, wordmark) {
   context.fillStyle = "#75e8ff";
   context.font = "700 42px Arial, sans-serif";
   context.letterSpacing = "12px";
-  context.fillText("IRUZ", 382, 177);
+  context.fillText("AZURY", 382, 177);
 
   context.fillStyle = "#f4faff";
   context.font = "800 116px Arial, sans-serif";

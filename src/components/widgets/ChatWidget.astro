@@ -63,7 +63,7 @@ const flowConfig = {
           <p class="chat-window__status">{t("chat.status")}</p>
         </div>
       </div>
-      <button id="chat-close" class="chat-window__close" aria-label="Cerrar chat">
+      <button id="chat-close" class="chat-window__close" aria-label={lang === "es" ? "Cerrar chat" : "Close chat"}>
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="18"
@@ -101,7 +101,7 @@ const flowConfig = {
   </div>
 
   <!-- Toggle button -->
-  <button id="chat-toggle" class="chat-toggle" aria-label="Abrir chat">
+  <button id="chat-toggle" class="chat-toggle" aria-label={lang === "es" ? "Abrir chat" : "Open chat"}>
     <svg
       xmlns="http://www.w3.org/2000/svg"
       width="24"

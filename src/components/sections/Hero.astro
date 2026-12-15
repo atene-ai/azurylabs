@@ -12,24 +12,24 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 const modules = lang === "es"
   ? [
-      ["01", "ATENEA", "AGENTES DE IA"],
-      ["02", "LINDEX", "INGENIERÍA"],
-      ["03", "SALES OS", "ARM · VENTAS"],
-      ["04", "MI NEGOCIO", "OPERACIÓN"],
-      ["05", "CIEE", "DATOS"],
-      ["06", "SYSTEMS", "SOFTWARE"],
-      ["07", "CONNECT", "MENSAJERÍA"],
-      ["08", "TRACKING", "MEDICIÓN"],
+      ["01", "SALES OS", "ARM · VENTAS"],
+      ["02", "MY BUSINESS", "OPERACIÓN"],
+      ["03", "ATHENA", "AGENTES IA"],
+      ["04", "LINDEX", "INGENIERÍA IA"],
+      ["05", "CSRE", "ESTUDIOS Y DATOS"],
+      ["06", "SYSTEMS", "SOFTWARE Y CLOUD"],
+      ["07", "CONNECT", "SMS · VOZ · WHATSAPP"],
+      ["08", "TRACKING", "ATRIBUCIÓN"],
     ]
   : [
-      ["01", "ATENEA", "AI AGENTS"],
-      ["02", "LINDEX", "ENGINEERING"],
-      ["03", "SALES OS", "ARM · SALES"],
-      ["04", "MI NEGOCIO", "OPERATIONS"],
-      ["05", "CIEE", "DATA"],
-      ["06", "SYSTEMS", "SOFTWARE"],
-      ["07", "CONNECT", "MESSAGING"],
-      ["08", "TRACKING", "MEASUREMENT"],
+      ["01", "SALES OS", "AGENTIC ARM"],
+      ["02", "MY BUSINESS", "BUSINESS OPS"],
+      ["03", "ATHENA", "AI AGENTS"],
+      ["04", "LINDEX", "AUTONOMOUS ENG."],
+      ["05", "CSRE", "RESEARCH & EVAL"],
+      ["06", "SYSTEMS", "CUSTOM AI & CLOUD"],
+      ["07", "CONNECT", "SMS · VOICE · WA"],
+      ["08", "TRACKING", "ATTRIBUTION"],
     ];
 ---
 
@@ -51,6 +51,28 @@ const modules = lang === "es"
       <div class="hero__actions">
         <Button variant="primary" size="lg" href="#productos">{t("hero.ctaPrimary")}</Button>
         <Button variant="ghost" size="lg" href={t("cta.link")}>{t("hero.ctaSecondary")}</Button>
+      </div>
+
+      <div class="hero__flagships" aria-label={lang === "es" ? "Plataformas principales" : "Flagship platforms"}>
+        <span class="hero__flagships-label">{lang === "es" ? "Principales" : "Flagship"}</span>
+        <a
+          class="hero__flagship-link hero__flagship-link--primary"
+          href="https://crm.azurylabs.io"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Azury Sales OS
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a
+          class="hero__flagship-link"
+          href={`https://minegocio.iruzlabs.com/${lang}`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          My Business
+          <span aria-hidden="true">↗</span>
+        </a>
       </div>
 
       <p class="hero__presence">
@@ -193,6 +215,48 @@ const modules = lang === "es"
     flex-wrap: wrap;
     gap: var(--space-3);
     margin-top: 0.3rem;
+  }
+
+  .hero__flagships {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+  }
+
+  .hero__flagships-label {
+    color: var(--color-text-faint);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .hero__flagship-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.36rem 0.78rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    background: var(--color-surface);
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 180ms ease, color 180ms ease, transform 180ms ease, background 180ms ease;
+  }
+
+  .hero__flagship-link:hover {
+    border-color: var(--color-brand);
+    color: var(--color-text);
+    transform: translateY(-1px);
+  }
+
+  .hero__flagship-link--primary {
+    border-color: color-mix(in srgb, var(--color-brand) 42%, var(--color-border));
+    background: color-mix(in srgb, var(--color-brand) 10%, var(--color-surface));
+    color: var(--color-text);
   }
 
   .hero__presence,
@@ -415,14 +479,14 @@ const modules = lang === "es"
   }
 
   .system__module--4 {
-    right: 8%;
-    bottom: 7%;
+    right: 6%;
+    bottom: 14%;
     animation: atom-module-2 9.5s ease-in-out infinite;
   }
 
   .system__module--5 {
-    bottom: 9%;
-    left: 16%;
+    bottom: 14%;
+    left: 9%;
     animation: atom-module-4 8.5s ease-in-out infinite;
   }
 
