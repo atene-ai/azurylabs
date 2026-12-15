@@ -54,9 +54,9 @@ const nextLang = lang === "es" ? "en" : "es";
 const currentPath = Astro.url.pathname;
 let nextPath = currentPath;
 
-if (currentPath === "/" || currentPath === "/es/") {
+if (currentPath === "/" || currentPath === "/es" || currentPath === "/es/") {
   nextPath = "/en/";
-} else if (currentPath === "/en/") {
+} else if (currentPath === "/en" || currentPath === "/en/") {
   nextPath = "/es/";
 } else {
   // Replace /es/ with /en/ or vice versa
@@ -120,9 +120,9 @@ const enPath = lang === "en" ? currentPath : nextPath;
           <circle cx="12" cy="12" r="9"></circle>
           <path d="M3 12h18M12 3c2.3 2.5 3.5 5.5 3.5 9s-1.2 6.5-3.5 9c-2.3-2.5-3.5-5.5-3.5-9S9.7 5.5 12 3Z"></path>
         </svg>
-        <select onchange="window.location.href=this.value" aria-label={languageLabel}>
-          <option value={esPath} selected={lang === "es"}>ES</option>
-          <option value={enPath} selected={lang === "en"}>EN</option>
+        <select data-lang-picker aria-label={languageLabel}>
+          <option value={esPath} data-lang="es" selected={lang === "es"}>ES</option>
+          <option value={enPath} data-lang="en" selected={lang === "en"}>EN</option>
         </select>
       </div>
 
@@ -173,9 +173,9 @@ const enPath = lang === "en" ? currentPath : nextPath;
         <circle cx="12" cy="12" r="9"></circle>
         <path d="M3 12h18M12 3c2.3 2.5 3.5 5.5 3.5 9s-1.2 6.5-3.5 9c-2.3-2.5-3.5-5.5-3.5-9S9.7 5.5 12 3Z"></path>
       </svg>
-      <select onchange="window.location.href=this.value" aria-label={languageLabel}>
-        <option value={esPath} selected={lang === "es"}>Español</option>
-        <option value={enPath} selected={lang === "en"}>English</option>
+      <select data-lang-picker aria-label={languageLabel}>
+        <option value={esPath} data-lang="es" selected={lang === "es"}>Español</option>
+        <option value={enPath} data-lang="en" selected={lang === "en"}>English</option>
       </select>
     </div>
     <a href={t("cta.link")} class="navbar__cta">{t("nav.scheduleDemo")}</a>
@@ -212,6 +212,7 @@ const enPath = lang === "en" ? currentPath : nextPath;
 
     // Toggle body scroll lock
     document.body.style.overflow = newState ? "hidden" : "";
+    document.documentElement.dataset.mobileMenu = newState ? "open" : "";
   });
 
   // Close on link click
@@ -221,6 +222,7 @@ const enPath = lang === "en" ? currentPath : nextPath;
       burger?.setAttribute("aria-expanded", "false");
       mobileMenu?.setAttribute("aria-hidden", "true");
       document.body.style.overflow = "";
+      delete document.documentElement.dataset.mobileMenu;
     });
   });
 
@@ -235,6 +237,26 @@ const enPath = lang === "en" ? currentPath : nextPath;
     button.addEventListener("click", () => {
       const currentTheme = document.documentElement.dataset.theme || "dark";
       applyTheme(currentTheme === "dark" ? "light" : "dark");
+    });
+  });
+
+  document.querySelectorAll("[data-lang-picker]").forEach((select) => {
+    select.addEventListener("change", (event) => {
+      const target = event.currentTarget;
+      if (!(target instanceof HTMLSelectElement)) return;
+      const option = target.selectedOptions[0];
+      const chosen = option?.dataset.lang;
+      if (chosen === "es" || chosen === "en") {
+        document.cookie = `azury-lang=${chosen}; Path=/; Max-Age=31536000; SameSite=Lax`;
+        try {
+          localStorage.setItem("azury-lang", chosen);
+        } catch {
+          // Ignore storage restrictions
+        }
+      }
+      if (target.value) {
+        window.location.href = target.value;
+      }
     });
   });
 </script>
@@ -504,11 +526,14 @@ const enPath = lang === "en" ? currentPath : nextPath;
   .language-picker select {
     width: 48px;
     height: 100%;
-    padding: 0 1.1rem 0 0;
+    padding: 0 1.25rem 0 0;
     border: 0;
     outline: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
     appearance: none;
-    background: transparent;
+    background-color: transparent;
+    background-image: none;
     color: currentColor;
     cursor: pointer;
     font-family: var(--font-body);
@@ -708,5 +733,10 @@ const enPath = lang === "en" ? currentPath : nextPath;
 
   :global(:root[data-theme="light"]) .navbar__mobile {
     background: #f6f7fb;
+  }
+
+  :global(:root[data-mobile-menu="open"] .chat-widget) {
+    opacity: 0;
+    pointer-events: none;
   }
 </style>

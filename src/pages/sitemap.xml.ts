@@ -35,6 +35,7 @@ export const GET: APIRoute = async ({ site, locals }) => {
     const enHref = new URL(path ? `/en/${path}` : "/en/", base);
     const alternates = [
       { hreflang: "es", href: esHref },
+      { hreflang: "en-US", href: enHref },
       { hreflang: "en", href: enHref },
       { hreflang: "x-default", href: enHref },
     ];
@@ -46,6 +47,7 @@ export const GET: APIRoute = async ({ site, locals }) => {
   const blogIndexEn = new URL("/en/blog", base);
   const blogAlternates = [
     { hreflang: "es", href: blogIndexEs },
+    { hreflang: "en-US", href: blogIndexEn },
     { hreflang: "en", href: blogIndexEn },
     { hreflang: "x-default", href: blogIndexEn },
   ];
@@ -66,7 +68,11 @@ export const GET: APIRoute = async ({ site, locals }) => {
       const alternates = [
         { hreflang: "es", href: esHref },
         ...(enSlugs.has(article.slug)
-          ? [{ hreflang: "en", href: enHref }, { hreflang: "x-default", href: enHref }]
+          ? [
+              { hreflang: "en-US", href: enHref },
+              { hreflang: "en", href: enHref },
+              { hreflang: "x-default", href: enHref },
+            ]
           : [{ hreflang: "x-default", href: esHref }]),
       ];
       entries.push(urlEntry(esHref, alternates, article.updatedAt?.slice(0, 10)));
@@ -78,6 +84,7 @@ export const GET: APIRoute = async ({ site, locals }) => {
       const esHref = new URL(`/es/blog/${article.slug}`, base);
       const alternates = [
         ...(esSlugs.has(article.slug) ? [{ hreflang: "es", href: esHref }] : []),
+        { hreflang: "en-US", href: enHref },
         { hreflang: "en", href: enHref },
         { hreflang: "x-default", href: enHref },
       ];
@@ -100,7 +107,11 @@ export const GET: APIRoute = async ({ site, locals }) => {
       const alternates = [
         { hreflang: "es", href: esHref },
         ...(enSlugs.has(member.slug)
-          ? [{ hreflang: "en", href: enHref }, { hreflang: "x-default", href: enHref }]
+          ? [
+              { hreflang: "en-US", href: enHref },
+              { hreflang: "en", href: enHref },
+              { hreflang: "x-default", href: enHref },
+            ]
           : [{ hreflang: "x-default", href: esHref }]),
       ];
       entries.push(urlEntry(esHref, alternates, member.updatedAt?.slice(0, 10)));
@@ -111,6 +122,7 @@ export const GET: APIRoute = async ({ site, locals }) => {
       const esHref = new URL(`/es/equipo/${member.slug}`, base);
       const alternates = [
         ...(esSlugs.has(member.slug) ? [{ hreflang: "es", href: esHref }] : []),
+        { hreflang: "en-US", href: enHref },
         { hreflang: "en", href: enHref },
         { hreflang: "x-default", href: enHref },
       ];

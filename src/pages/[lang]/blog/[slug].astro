@@ -15,7 +15,7 @@ export const prerender = false;
 
 const { lang: rawLang, slug } = Astro.params;
 const lang = rawLang === "en" ? "en" : "es";
-const htmlLang = lang === "en" ? "en" : "es-MX";
+const htmlLang = lang === "en" ? "en-US" : "es-MX";
 
 // La cookie la pone /api/preview tras validar el secreto de Strapi.
 const isPreview = Astro.cookies.get("__preview")?.value === "draft";
@@ -49,11 +49,11 @@ if (!article) {
 
 const copy = {
   es: {
-    notFound: "Articulo no encontrado",
+    notFound: "Artículo no encontrado",
     notFoundBody: "Puede que se haya despublicado o que la URL sea incorrecta.",
     back: "← Volver al blog",
-    previewUnpublished: "Vista previa — este articulo aun no esta publicado",
-    previewOfPublished: "Vista previa — borrador de un articulo ya publicado",
+    previewUnpublished: "Vista previa — este artículo aún no está publicado",
+    previewOfPublished: "Vista previa — borrador de un artículo ya publicado",
     exitPreview: "Salir de la vista previa",
     readingTime: (m: number) => `${m} min de lectura`,
   },

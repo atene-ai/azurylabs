@@ -10,7 +10,7 @@ export const prerender = false;
 
 const { lang: rawLang } = Astro.params;
 const lang = rawLang === "en" ? "en" : "es";
-const htmlLang = lang === "en" ? "en" : "es-MX";
+const htmlLang = lang === "en" ? "en-US" : "es-MX";
 const t = useTranslations(lang);
 
 // The client script needs a handful of these strings (status labels, canned
@@ -57,7 +57,7 @@ const clientStrings = {
           </button>
         </nav>
 
-        <button class="theme-toggle" type="button" id="support-theme-toggle" aria-label={lang === "es" ? "Tema" : "Theme"}>
+        <button class="theme-toggle" type="button" id="support-theme-toggle" aria-label={lang === "es" ? "Cambiar tema" : "Toggle theme"}>
           <span class="theme-toggle__icon" aria-hidden="true">
             <svg class="sun-icon" viewBox="0 0 24 24">
               <circle cx="12" cy="12" r="4"></circle>

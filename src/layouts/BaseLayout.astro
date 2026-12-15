@@ -25,7 +25,7 @@ export interface Props {
 const {
   title = "Azury Labs",
   description = "",
-  lang = "en",
+  lang = "en-US",
   canonical,
   image = DEFAULT_OG_IMAGE,
   ogType = "website",
@@ -48,6 +48,7 @@ const hreflangAlternates = langMatch
       const enHref = new URL(`/en${rest}`, site).toString();
       return [
         { hreflang: "es", href: esHref },
+        { hreflang: "en-US", href: enHref },
         { hreflang: "en", href: enHref },
         { hreflang: "x-default", href: enHref },
       ];
@@ -140,7 +141,7 @@ const structuredData = {
       description:
         "Applied AI, Agentic Relationship Management (ARM), autonomous software engineering and custom software by Azury Labs LLC.",
       publisher: { "@id": `${site}#organization` },
-      inLanguage: ["en", "es-MX"],
+      inLanguage: ["en-US", "es-MX"],
     },
   ],
 };
